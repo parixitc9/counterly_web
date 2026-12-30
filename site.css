@@ -438,3 +438,13 @@ s{color:var(--muted)}
 
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* 2.0: real screenshots instead of drawn ones */
+.shot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 60px -30px rgba(23,32,51,.35)}
+.shot figcaption{margin-top:10px}
+.soon{display:inline-block;padding:2px 9px;border-radius:8px;background:var(--tint);color:var(--blue-ink);font-size:.75rem;font-weight:600;vertical-align:middle;white-space:nowrap}
+.facts dd{min-width:0;overflow-wrap:anywhere}
+.n{position:relative;z-index:1;background:#fff}
+.band .n{background:var(--canvas)}
+.prose pre{white-space:pre-wrap;overflow-wrap:anywhere}
+@media (min-width:960px){.hero2 .wrap{grid-template-columns:5fr 7fr;gap:48px}}
